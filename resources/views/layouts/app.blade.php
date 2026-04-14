@@ -34,7 +34,7 @@
 
     <footer>
         <div class="footer-content">
-            <p><strong>Activity 12</strong></p>
+            <p><strong>Activity 11</strong></p>
             <p>Developed by: <em>Ana Luisa Quintero Arellano</em></p>
         </div>
     </footer>

@@ -1,36 +1,45 @@
-@extends('layouts.app')
+@extends('adminlte::page')
 @section('title', 'Contact')
+@section('content_header')
+    <h1>Contact Us</h1>
+@endsection
 @section('content')
 
-<div class="page-hero">
-    <h2>Contact Us</h2>
-    <p class="subtitle">We'd love to hear from you</p>
+<div class="row">
+    <div class="col-md-7">
+        <div class="card">
+            <div class="card-header"><h3 class="card-title">Send a Message</h3></div>
+            <div class="card-body">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" class="form-control" placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" class="form-control" placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea class="form-control" rows="4" placeholder="Write your message here..."></textarea>
+                </div>
+                <button class="btn btn-primary btn-block">Send Message</button>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-5">
+        <div class="card">
+            <div class="card-header"><h3 class="card-title">Direct Contact</h3></div>
+            <div class="card-body">
+                <p><i class="fas fa-envelope text-primary mr-2"></i> tu@email.com</p>
+                <p><i class="fas fa-phone text-success mr-2"></i> +52 667 123 4567</p>
+                <p><i class="fas fa-map-marker-alt text-danger mr-2"></i> Culiacán, Sinaloa</p>
+            </div>
+        </div>
+    </div>
 </div>
 
-<div class="contact-layout">
-    <div class="contact-form">
-        <h3>Send a Message</h3>
-        <div class="form-group">
-            <label>Full Name</label>
-            <input type="text" placeholder="Your name" class="form-input">
-        </div>
-        <div class="form-group">
-            <label>Email Address</label>
-            <input type="email" placeholder="your@email.com" class="form-input">
-        </div>
-        <div class="form-group">
-            <label>Message</label>
-            <textarea placeholder="Write your message here..." class="form-textarea"></textarea>
-        </div>
-        <button class="btn-submit">Send Message</button>
-    </div>
+@endsection
 
-    <div class="contact-info">
-        <h3>Direct Contact</h3>
-        <div class="info-item">tu@email.com</div>
-        <div class="info-item">+52 667 123 4567</div>
-        <div class="info-item">Culiacán, Sinaloa</div>
-    </div>
-</div>
-
+@section('footer')
+    <strong></strong>
 @endsection
